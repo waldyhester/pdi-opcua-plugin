@@ -41,7 +41,7 @@
     <dependency>
       <groupId>org.eclipse.milo</groupId>
       <artifactId>sdk-client</artifactId>
-      <version>RELEASE</version>
+      <version>0.3.5</version>
     </dependency>
     <dependency>
       <groupId>pentaho-kettle</groupId>
@@ -86,7 +86,7 @@
       <dependency>
         <groupId>org.eclipse.milo</groupId>
         <artifactId>sdk-client</artifactId>
-        <version>RELEASE</version>
+        <version>0.3.5</version>
       </dependency>
       <dependency>
         <groupId>pentaho-kettle</groupId>
